@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.CabeloController">
+   <children>
+      <Label layoutX="30.0" layoutY="22.0" text="✧₊⁺⋆☾⋆.˚₊✩Salão da Luna✩₊˚.⋆☾⋆⁺₊✧">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="120.0" layoutY="162.0" text="Nova coloração para o seu cabelo:" />
+      <Label layoutX="232.0" layoutY="115.0" text="PREENCHA A SUA FICHA">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label layoutX="92.0" layoutY="198.0" text="Quantidade de cm que devemos cortar:" />
+      <Label layoutX="183.0" layoutY="238.0" text="Textura do seu cabelo:" />
+      <TextField fx:id="txt_cor" layoutX="312.0" layoutY="159.0" />
+      <TextField fx:id="txt_corte" layoutX="312.0" layoutY="195.0" />
+      <TextField fx:id="txt_textura" layoutX="313.0" layoutY="236.0" />
+      <Button fx:id="bt_pintar" layoutX="165.0" layoutY="316.0" mnemonicParsing="false" onAction="#ir_pintar" prefHeight="25.0" prefWidth="74.0" text="pintar" />
+      <Button fx:id="bt_cortar" layoutX="277.0" layoutY="316.0" mnemonicParsing="false" onAction="#ir_cortar" prefHeight="25.0" prefWidth="74.0" text="cortar" />
+      <Button fx:id="bt_lavar" layoutX="395.0" layoutY="316.0" mnemonicParsing="false" onAction="#ir_lavar" prefHeight="25.0" prefWidth="74.0" text="lavar" />
+      <Button fx:id="bt_voltar" layoutX="14.0" layoutY="335.0" mnemonicParsing="false" onAction="#voltar_ant" prefHeight="39.0" prefWidth="59.0" text="⬅">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

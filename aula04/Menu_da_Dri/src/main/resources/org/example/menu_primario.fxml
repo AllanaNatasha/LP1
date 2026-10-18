@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.MenuPrimarioController">
+   <children>
+      <Button fx:id="bt_classes_atv_01" layoutX="74.0" layoutY="193.0" mnemonicParsing="false" onAction="#ir_para_menu_atv_01" prefHeight="35.0" prefWidth="135.0" text="Classes Atividade 01" />
+      <Button fx:id="bt_classes_atv_02" layoutX="391.0" layoutY="193.0" mnemonicParsing="false" onAction="#ir_para_menu_atv_02" prefHeight="35.0" prefWidth="135.0" text="Classes Atividade 02" />
+      <Label alignment="CENTER" layoutX="209.0" layoutY="57.0" prefHeight="56.0" prefWidth="182.0" text="✦ MENU ✦" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="32.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

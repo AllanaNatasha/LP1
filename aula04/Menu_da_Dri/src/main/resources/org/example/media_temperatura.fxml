@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.TemperaturaController">
+   <children>
+      <Label layoutX="112.0" layoutY="28.0" text="🌡MÉDIA DA TEMPERATURA🌡">
+         <font>
+            <Font name="System Bold" size="26.0" />
+         </font>
+      </Label>
+      <VBox alignment="TOP_RIGHT" layoutX="192.0" layoutY="82.0" prefHeight="289.0" prefWidth="98.0" spacing="4.0">
+         <children>
+            <Label text="Janeiro:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Fevereiro:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Março:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Abril:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Maio:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Junho:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Julho:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Agosto:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Setembro:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Outubro:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Novembro:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label text="Dezembro:">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="300.0" layoutY="82.0" prefHeight="200.0" prefWidth="100.0">
+         <children>
+            <TextField fx:id="txt_jan" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_fev" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_mar" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_abr" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_mai" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_jun" prefHeight="27.0" prefWidth="100.0" />
+            <TextField fx:id="txt_jul" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_ago" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_set" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_out" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_nov" prefHeight="25.0" prefWidth="75.0" />
+            <TextField fx:id="txt_dez" prefHeight="25.0" prefWidth="75.0" />
+         </children>
+      </VBox>
+      <Button fx:id="bt_calcular" layoutX="452.0" layoutY="181.0" mnemonicParsing="false" onAction="#calcular_media" prefHeight="38.0" prefWidth="75.0" text="calcular">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Button fx:id="bt_voltar" layoutX="24.0" layoutY="331.0" mnemonicParsing="false" onAction="#voltar_ant" prefHeight="39.0" prefWidth="59.0" text="⬅">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
