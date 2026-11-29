@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.MascaraController">
+   <children>
+      <Label layoutX="62.0" layoutY="14.0" text="DIY: Máscaras Carnaval 👹 🐼 🐸">
+         <font>
+            <Font name="System Bold" size="33.0" />
+         </font>
+      </Label>
+      <VBox alignment="TOP_RIGHT" layoutX="42.0" layoutY="168.0" prefHeight="99.0" prefWidth="63.0" spacing="20.0">
+         <children>
+            <Label text="Material:" />
+            <Label text="Estampa:" />
+            <Label text="Estilo:" />
+         </children>
+      </VBox>
+      <TextField fx:id="txt_material" layoutX="109.0" layoutY="165.0" />
+      <TextField fx:id="txt_estampa" layoutX="109.0" layoutY="202.0" />
+      <TextField fx:id="txt_estilo" layoutX="109.0" layoutY="239.0" />
+      <Button fx:id="bt_produzir" layoutX="483.0" layoutY="105.0" mnemonicParsing="false" onAction="#ir_produzir" prefHeight="25.0" prefWidth="78.0" text="produzir" />
+      <Button fx:id="bt_restaurar" layoutX="483.0" layoutY="310.0" mnemonicParsing="false" onAction="#ir_restaurar" prefHeight="25.0" prefWidth="78.0" text="restaurar" />
+      <Button fx:id="bt_pendurar" layoutX="483.0" layoutY="202.0" mnemonicParsing="false" onAction="#ir_pendurar" prefHeight="25.0" prefWidth="78.0" text="pendurar" />
+      <Button fx:id="bt_voltar" layoutX="14.0" layoutY="335.0" mnemonicParsing="false" onAction="#voltar_ant" prefHeight="39.0" prefWidth="59.0" text="⬅">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Button fx:id="bt_criar" layoutX="293.0" layoutY="140.0" mnemonicParsing="false" onAction="#ir_criar" prefHeight="25.0" prefWidth="70.0" text="criar" />
+      <Button fx:id="bt_consultar" layoutX="293.0" layoutY="179.0" mnemonicParsing="false" onAction="#ir_consultar" prefHeight="25.0" prefWidth="70.0" text="consultar" />
+      <Button fx:id="bt_atualizar" layoutX="293.0" layoutY="217.0" mnemonicParsing="false" onAction="#ir_atualizar" prefHeight="25.0" prefWidth="70.0" text="atualizar" />
+      <Button fx:id="bt_deletar" layoutX="293.0" layoutY="255.0" mnemonicParsing="false" onAction="#ir_deletar" prefHeight="25.0" prefWidth="70.0" text="deletar" />
+   </children>
+</AnchorPane>
